@@ -1,1 +1,1 @@
-Welcome to the Algorithm wiki!
+알고리즘을 공부하는 중 입니다
